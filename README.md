@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**blastRadius-ux/blastRadius-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BSc Mathematical and Computer Sciences student from South Africa with a strong interest in computer networking, IT infrastructure and cybersecurity.
 
-Here are some ideas to get you started:
+## About me
+- 🎓 Pursuing a BSc Mathematical and Computer Sciences.
+- 🌐 Currently studying CCNA through Jeremy's IT Lab.
+- 🛡️ ITWeb Security Summit 2025 Hackathon – Red Team participant.
+- 💻 Academic experience with programming and database systems.
+- 🚀 Working towards building a practical networking portfolio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical knowledge
+- C++
+- SQL
+- PHP
+- Laravel
+- MySQL
+
+## Currently learning
+- Computer networking fundamentals
+- CCNA curriculum
+- Git and GitHub
+
+## Career interests
+Network Engineering | Network Administration | IT Support | IT Infrastructure | Cybersecurity
